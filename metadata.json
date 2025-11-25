@@ -1,0 +1,5 @@
+{
+  "name": "QuantBridge: The Brain",
+  "description": "A high-frequency trading dashboard and strategy builder serving as the 'Brain' for an MT5 'Hand'. Features AI-assisted MQL5 generation.",
+  "requestFramePermissions": []
+}
